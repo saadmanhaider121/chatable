@@ -1,182 +1,176 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <title>Chat App</title>
-
-    <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discord - Minecraft Hype (2016)</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <div class="app">
 
-        <!-- Sidebar -->
-        <aside class="sidebar">
+    <div class="win10-window">
+        <div class="title-bar">
+            <div class="title-bar-left">
+                <svg class="title-bar-icon" viewBox="0 0 127.14 96.36" fill="#b9bbbe" width="14" height="14">
+                    <path d="M107.7,8.07A105.15,105.15,0,0,0,77.26,0a77.19,77.19,0,0,0-3.3,6.83A96.67,96.67,0,0,0,53.22,6.83,77.19,77.19,0,0,0,49.88,0,105.15,105.15,0,0,0,19.44,8.07C3.66,31.58-1.95,54.65,1,77.53a105.73,105.73,0,0,0,32,16.29,80.68,80.68,0,0,0,6.77-11,68.29,68.29,0,0,1-10.64-5.12c.9-.66,1.8-1.34,2.65-2a75.58,75.58,0,0,0,91,0c.85.69,1.75,1.37,2.65,2a68.29,68.29,0,0,1-10.64,5.12,80.68,80.68,0,0,0,6.77,11,105.73,105.73,0,0,0,32-16.29C130.41,47.55,124.27,24.73,107.7,8.07ZM42.45,65.69C36.18,65.69,31,60,31,53S36.18,40.36,42.45,40.36,53.83,46,53.83,53,48.72,65.69,42.45,65.69Zm42.24,0C78.41,65.69,73.24,60,73.24,53S78.41,40.36,84.69,40.36,96.07,46,96.07,53,91,65.69,84.69,65.69Z"/>
+                </svg>
+                <span>Discord</span>
+            </div>
+            <div class="window-controls">
+                <div class="control-btn">—</div>
+                <div class="control-btn">❑</div>
+                <div class="control-btn close">✕</div>
+            </div>
+        </div>
 
-            <div class="sidebar-header">
-                <h1>Chat App</h1>
-
-                <button id="newChatBtn" class="new-chat-btn">
-                    <span>+</span>
-                    New Chat
-                </button>
+        <div class="discord-container">
+            
+            <div class="server-sidebar">
+                <div class="server-icon active" style="background: #7289da;">
+                    <svg viewBox="0 0 127.14 96.36" fill="white" width="28">
+                        <path d="M107.7,8.07A105.15,105.15,0,0,0,77.26,0a77.19,77.19,0,0,0-3.3,6.83A96.67,96.67,0,0,0,53.22,6.83,77.19,77.19,0,0,0,49.88,0,105.15,105.15,0,0,0,19.44,8.07C3.66,31.58-1.95,54.65,1,77.53a105.73,105.73,0,0,0,32,16.29,80.68,80.68,0,0,0,6.77-11,68.29,68.29,0,0,1-10.64-5.12c.9-.66,1.8-1.34,2.65-2a75.58,75.58,0,0,0,91,0c.85.69,1.75,1.37,2.65,2a68.29,68.29,0,0,1-10.64,5.12,80.68,80.68,0,0,0,6.77,11,105.73,105.73,0,0,0,32-16.29C130.41,47.55,124.27,24.73,107.7,8.07ZM42.45,65.69C36.18,65.69,31,60,31,53S36.18,40.36,42.45,40.36,53.83,46,53.83,53,48.72,65.69,42.45,65.69Zm42.24,0C78.41,65.69,73.24,60,73.24,53S78.41,40.36,84.69,40.36,96.07,46,96.07,53,91,65.69,84.69,65.69Z"/>
+                    </svg>
+                </div>
+                <div class="server-separator"></div>
+                <div class="server-icon">MC</div>
+                <div class="server-icon">LAN</div>
             </div>
 
-            <!-- Search -->
-            <div class="search-container">
-                <input type="text" id="searchInput" placeholder="Search chats..." />
-            </div>
-
-            <!-- Chat List -->
-            <div id="chatList" class="chat-list">
-                <div class="chat-item active">
-                    <div class="chat-avatar">JD</div>
-
-                    <div class="chat-info">
-                        <h3>John Doe</h3>
-                        <p>Hey, how are you?</p>
+            <div class="channels-sidebar">
+                <div>
+                    <div class="channels-header">
+                        Minecraft Squad ⚔️
                     </div>
-
-                    <span class="chat-time">10:42 AM</span>
-                </div>
-
-                <div class="chat-item">
-                    <div class="chat-avatar">AS</div>
-
-                    <div class="chat-info">
-                        <h3>Alex Smith</h3>
-                        <p>See you tomorrow!</p>
-                    </div>
-
-                    <span class="chat-time">Yesterday</span>
-                </div>
-            </div>
-
-            <!-- User Profile -->
-            <div class="profile">
-                <div class="profile-avatar">YO</div>
-
-                <div class="profile-info">
-                    <strong>You</strong>
-                    <span>Online</span>
-                </div>
-
-                <button class="profile-menu">⋮</button>
-            </div>
-
-        </aside>
-
-
-        <!-- Main Chat -->
-        <main class="chat-window">
-
-            <!-- Chat Header -->
-            <header class="chat-header">
-
-                <div class="user-details">
-                    <div class="chat-avatar large">JD</div>
-
-                    <div>
-                        <h2 id="chatUserName">John Doe</h2>
-                        <span id="chatStatus">Online</span>
+                    <div class="channel-list">
+                        <div class="channel-category">Text Channels</div>
+                        <div class="channel-item active">general</div>
+                        <div class="channel-item">resource-packs</div>
+                        <div class="channel-item">server-ip</div>
+                        <div style="height: 15px;"></div>
+                        <div class="channel-category">Voice Channels</div>
+                        <div class="channel-item voice">🔊 General Voice</div>
+                        <div class="channel-item voice">🔊 Minecraft 1</div>
                     </div>
                 </div>
 
-                <div class="header-actions">
-                    <button title="Search">🔍</button>
-                    <button title="Call">📞</button>
-                    <button title="More">⋮</button>
-                </div>
-
-            </header>
-
-
-            <!-- Messages -->
-            <section id="messages" class="messages">
-
-                <div class="message received">
-                    <div class="message-avatar">JD</div>
-
-                    <div class="message-content">
-                        <div class="message-bubble">
-                            Hey! How are you doing?
+                <div class="user-footer">
+                    <div class="user-info">
+                        <div class="avatar-container">
+                            <div class="avatar self">ST</div>
+                            <div class="status-dot"></div>
                         </div>
-
-                        <span class="message-time">10:40 AM</span>
-                    </div>
-                </div>
-
-
-                <div class="message sent">
-
-                    <div class="message-content">
-                        <div class="message-bubble">
-                            I'm doing great! How about you?
+                        <div class="user-text-details">
+                            <span class="username">Steve</span>
+                            <span class="user-tag">#2016</span>
                         </div>
-
-                        <span class="message-time">10:41 AM</span>
                     </div>
-
-                </div>
-
-
-                <div class="message received">
-
-                    <div class="message-avatar">JD</div>
-
-                    <div class="message-content">
-                        <div class="message-bubble">
-                            I'm good! What are you up to today?
-                        </div>
-
-                        <span class="message-time">10:42 AM</span>
+                    <div class="user-controls">
+                        <span>🎙️</span>
+                        <span>🎧</span>
+                        <span>⚙️</span>
                     </div>
-
                 </div>
-
-            </section>
-
-
-            <!-- Typing Indicator -->
-            <div id="typingIndicator" class="typing-indicator hidden">
-                <span></span>
-                <span></span>
-                <span></span>
-                <p>John is typing...</p>
             </div>
 
+            <div class="chat-area">
+                <div class="chat-header">
+                    <div class="chat-header-left">
+                        <span class="chat-header-hashtag">#</span>
+                        <span>general</span>
+                        <span class="chat-header-desc">Minecraft Windows 10 edition launch night! 🚀</span>
+                    </div>
+                </div>
 
-            <!-- Message Input -->
-            <footer class="message-input-container">
+                <div class="messages-container" id="messagesContainer">
+                    
+                    <div class="message">
+                        <div class="msg-avatar red">N1</div>
+                        <div class="msg-content-wrapper">
+                            <div class="msg-header">
+                                <span class="msg-author red-text">Neo_Gamer</span>
+                                <span class="msg-timestamp">Today at 5:12 PM</span>
+                            </div>
+                            <div class="msg-body">
+                                Yo guys!! Did you get your free Windows 10 Edition key because you own Java?? I just claimed mine on the Mojang site!
+                            </div>
+                        </div>
+                    </div>
 
-                <button id="emojiBtn" class="input-action" title="Emoji">
-                    😊
-                </button>
+                    <div class="message">
+                        <div class="msg-avatar yellow">KB</div>
+                        <div class="msg-content-wrapper">
+                            <div class="msg-header">
+                                <span class="msg-author yellow-text">KingBowser99</span>
+                                <span class="msg-timestamp">Today at 5:14 PM</span>
+                            </div>
+                            <div class="msg-body">
+                                Yeah! I just got mine set up. It loads so fast compared to Java. We can literally cross-play with Xbox players too lol.
+                            </div>
+                        </div>
+                    </div>
 
-                <button id="attachBtn" class="input-action" title="Attach file">
-                    📎
-                </button>
+                    <div class="message">
+                        <div class="msg-avatar purple">MC</div>
+                        <div class="msg-content-wrapper">
+                            <div class="msg-header">
+                                <span class="msg-author purple-text">Minecrafter2016</span>
+                                <span class="msg-timestamp">Today at 5:15 PM</span>
+                            </div>
+                            <div class="msg-body">
+                                Setup the discord voice channel call, we need to coordinate who's hosting the world. I'm finishing up my homework and then I'm hopping straight on!
+                            </div>
+                        </div>
+                    </div>
 
-                <input type="text" id="messageInput" placeholder="Type a message..." autocomplete="off" />
+                </div>
 
-                <button id="sendBtn" class="send-btn">
-                    Send
-                </button>
+                <div class="input-area">
+                    <div class="input-wrapper">
+                        <input type="text" id="chatInput" placeholder="Message #general" autofocus>
+                    </div>
+                </div>
 
-            </footer>
+            </div>
 
-        </main>
+            <div class="member-sidebar">
+                <div>
+                    <div class="member-group">Online — 3</div>
+                    
+                    <div class="member-item active-game">
+                        <div class="avatar-container small">
+                            <div class="avatar red small">N1</div>
+                        </div>
+                        <div class="member-details">
+                            <span class="member-name">Neo_Gamer</span>
+                            <span class="game-status">Playing Minecraft</span>
+                        </div>
+                    </div>
 
+                    <div class="member-item active-game">
+                        <div class="avatar-container small">
+                            <div class="avatar yellow small">KB</div>
+                        </div>
+                        <div class="member-details">
+                            <span class="member-name">KingBowser99</span>
+                            <span class="game-status">Playing Minecraft</span>
+                        </div>
+                    </div>
+
+                    <div class="member-item">
+                        <div class="avatar-container small">
+                            <div class="avatar purple small">MC</div>
+                        </div>
+                        <div class="member-details">
+                            <span class="member-name standard">Minecrafter2016</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
     </div>
 
-
-    <!-- Hidden File Input -->
-    <input type="file" id="fileInput" hidden />
-
-    <script src="script.js"></script>
+    <script src="app.js"></script>
 </body>
-
 </html>
