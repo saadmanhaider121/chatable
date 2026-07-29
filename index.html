@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Chat App</title>
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="app">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="sidebar-header">
+                <h1>Chat App</h1>
+
+                <button id="newChatBtn" class="new-chat-btn">
+                    <span>+</span>
+                    New Chat
+                </button>
+            </div>
+
+            <!-- Search -->
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Search chats..." />
+            </div>
+
+            <!-- Chat List -->
+            <div id="chatList" class="chat-list">
+                <div class="chat-item active">
+                    <div class="chat-avatar">JD</div>
+
+                    <div class="chat-info">
+                        <h3>John Doe</h3>
+                        <p>Hey, how are you?</p>
+                    </div>
+
+                    <span class="chat-time">10:42 AM</span>
+                </div>
+
+                <div class="chat-item">
+                    <div class="chat-avatar">AS</div>
+
+                    <div class="chat-info">
+                        <h3>Alex Smith</h3>
+                        <p>See you tomorrow!</p>
+                    </div>
+
+                    <span class="chat-time">Yesterday</span>
+                </div>
+            </div>
+
+            <!-- User Profile -->
+            <div class="profile">
+                <div class="profile-avatar">YO</div>
+
+                <div class="profile-info">
+                    <strong>You</strong>
+                    <span>Online</span>
+                </div>
+
+                <button class="profile-menu">⋮</button>
+            </div>
+
+        </aside>
+
+
+        <!-- Main Chat -->
+        <main class="chat-window">
+
+            <!-- Chat Header -->
+            <header class="chat-header">
+
+                <div class="user-details">
+                    <div class="chat-avatar large">JD</div>
+
+                    <div>
+                        <h2 id="chatUserName">John Doe</h2>
+                        <span id="chatStatus">Online</span>
+                    </div>
+                </div>
+
+                <div class="header-actions">
+                    <button title="Search">🔍</button>
+                    <button title="Call">📞</button>
+                    <button title="More">⋮</button>
+                </div>
+
+            </header>
+
+
+            <!-- Messages -->
+            <section id="messages" class="messages">
+
+                <div class="message received">
+                    <div class="message-avatar">JD</div>
+
+                    <div class="message-content">
+                        <div class="message-bubble">
+                            Hey! How are you doing?
+                        </div>
+
+                        <span class="message-time">10:40 AM</span>
+                    </div>
+                </div>
+
+
+                <div class="message sent">
+
+                    <div class="message-content">
+                        <div class="message-bubble">
+                            I'm doing great! How about you?
+                        </div>
+
+                        <span class="message-time">10:41 AM</span>
+                    </div>
+
+                </div>
+
+
+                <div class="message received">
+
+                    <div class="message-avatar">JD</div>
+
+                    <div class="message-content">
+                        <div class="message-bubble">
+                            I'm good! What are you up to today?
+                        </div>
+
+                        <span class="message-time">10:42 AM</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Typing Indicator -->
+            <div id="typingIndicator" class="typing-indicator hidden">
+                <span></span>
+                <span></span>
+                <span></span>
+                <p>John is typing...</p>
+            </div>
+
+
+            <!-- Message Input -->
+            <footer class="message-input-container">
+
+                <button id="emojiBtn" class="input-action" title="Emoji">
+                    😊
+                </button>
+
+                <button id="attachBtn" class="input-action" title="Attach file">
+                    📎
+                </button>
+
+                <input type="text" id="messageInput" placeholder="Type a message..." autocomplete="off" />
+
+                <button id="sendBtn" class="send-btn">
+                    Send
+                </button>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+
+    <!-- Hidden File Input -->
+    <input type="file" id="fileInput" hidden />
+
+    <script src="script.js"></script>
+</body>
+
+</html>
